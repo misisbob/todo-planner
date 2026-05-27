@@ -1,0 +1,11 @@
+body {
+  background-color: #e8f5e9;
+}
+
+.card {
+  border-left: 4px solid #28a745;
+}
+
+.card:hover {
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.3);
+}
